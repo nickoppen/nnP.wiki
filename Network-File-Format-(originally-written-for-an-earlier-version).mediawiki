@@ -1,8 +1,11 @@
-== Network File (.enn) ==
+== Network File (.nn) ==
+
+Note: The easiest way to use this file is to get the system to generate one for you. Create a network with the desired topology and save it. Then, if you wish, edit it with a text editor.
+
 === Version Clause ===
  <nowiki>Version(<major version>,<minor version>,<revision>)</nowiki>
 
-The version clause refers to the format version of the .enn file. This is to allow backwards compatibility as the file format changes. The version clause appears first in the file
+The version clause refers to the format version of the .nn file. This is to allow backwards compatibility as the file format changes. The version clause appears first in the file
 
 E.g.
 
